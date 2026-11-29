@@ -8,11 +8,11 @@ $2.30M in sales and $286K in profit.
 
 ## 🔴 Live Demo
 
-> **[Live app URL goes here after deploying to Streamlit Community Cloud]**
+### 👉 https://shad-superstore-bi.streamlit.app/
 
 ## 📸 Screenshots
 
-> Add 2-3 screenshots of the running app here (KPI cards, charts, sidebar filters).
+![Superstore Executive Dashboard - KPI cards, filters and charts](docs/screenshot.png)
 
 ## ✨ Features
 
